@@ -1,6 +1,6 @@
 cask "coconotch" do
-  version "0.4.3"
-  sha256 "bc3fb59a0a96c8e70915ef3d960c9b6d181f1b404a183868060a605624bfc446"
+  version "0.5.0"
+  sha256 "d013062d49f048e24676fcfb42899bddfe2c94ffabe3b6134dad699181df926b"
 
   url "https://github.com/juangarcia-ts/coconotch/releases/download/v#{version}/CocoNotch-#{version}.zip"
   name "CocoNotch"
